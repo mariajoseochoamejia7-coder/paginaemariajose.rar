@@ -1,0 +1,67 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.fondopagina {
+	background-color: rgba(64, 147, 255, 0.327);
+}
+
+.encabezado, .menudecontenido  {
+	background-color:rgb(255, 255, 255);
+	width: 80%;
+	max-width: 1000;
+	padding: 10px;
+	margin: 20px auto;
+	}
+
+.encabezado {
+	
+	border-color: royalblue;
+	border-width: 3px;
+	border-style: double;
+}
+
+#logotexto {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+
+#TITULOPRINCIPAL{
+	text-align: center;
+}
+
+.E {
+	color: rgba(255, 0, 90 , 0.80);
+	font-family: Monotype Corsiva;
+}
+
+ .PRO {
+ 	color:royalblue;
+
+ }
+ .MENUDEOPCIONES{
+	border-color: royalblue;
+	border-radius: 3px;
+	border-style: double;
+	background-color: #0352ad;
+	overflow: hidden;
+ }
+ #opcion{
+	background-color: #0352ad;
+	list-style: none;
+	float:right;
+ }
+ #enlaces{
+	padding: 10px 20px ;
+	display: block;
+	color: gold;
+	text-decoration: none;
+ }
+ #opcion:hover {
+	background-color: #2e5eb7;
+	transition: background-color .3s;
+ }
+ 
